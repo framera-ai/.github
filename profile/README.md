@@ -32,6 +32,7 @@ const film = await framera.jobs.wait(job.id);
 - [Quickstart](https://developer.framera.ai/docs/quickstart)
 - [API reference](https://developer.framera.ai/docs/api)
 - [Playground](https://developer.framera.ai/playground)
+- [Run in Postman](https://www.postman.com/framera-ai-8225569/framera-ai/collection/60662239-1d27c93f-f556-44f2-b090-8126cdaba95e)
 - [Pricing](https://developer.framera.ai/pricing)
 - [Make films in the browser at framera.ai](https://framera.ai)
 
